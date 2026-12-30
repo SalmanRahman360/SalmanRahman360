@@ -22,18 +22,18 @@ I build useful apps and share simple tech tips that make everyday life easier. N
 
 ## Find me
 
-- 🌐 Website: [salmanrahman360.blogspot.com](https://salmanrahman360.blogspot.com)
-- 📰 Blog: [Salman Explains Tech](https://salmanexplainstech.blogspot.com)
-- 𝕏 X: [@SalmanRahman360](https://x.com/SalmanRahman360)
-- ▶️ YouTube: [@SalmanRahman360](https://www.youtube.com/@SalmanRahman360)
-- 📘 Facebook: [Hafez Md Salman Rahman](https://www.facebook.com/Hafez.Md.Salman.Rahman)
-- 📸 Instagram: [@hafez.md.salman.rahman](https://www.instagram.com/hafez.md.salman.rahman)
-- 🧵 Threads: [@hafez.md.salman.rahman](https://www.threads.net/@hafez.md.salman.rahman)
-- 🎵 TikTok: [@salmanrahmanksa](https://www.tiktok.com/@salmanrahmanksa)
-- 💼 LinkedIn: [Salman Rahman](https://www.linkedin.com/in/salmanrahman360)
-- ✍️ Medium: [@SalmanRahman360](https://medium.com/@SalmanRahman360)
-- 📌 Pinterest: [@salmanrahman360](https://www.pinterest.com/salmanrahman360)
-- 👽 Reddit: [u/SalmanRahman360](https://www.reddit.com/user/SalmanRahman360)
-- ✈️ Telegram: [@salmanrahmandigital](https://t.me/salmanrahmandigital)
+[![Website](https://img.shields.io/badge/Website-salmanrahman360-1a73e8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://salmanrahman360.blogspot.com)
+[![Blog](https://img.shields.io/badge/Blog-Salman_Explains_Tech-ff5722?style=for-the-badge&logo=blogger&logoColor=white)](https://salmanexplainstech.blogspot.com)
+[![X](https://img.shields.io/badge/X-%40SalmanRahman360-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SalmanRahman360)
+[![YouTube](https://img.shields.io/badge/YouTube-%40SalmanRahman360-ff0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SalmanRahman360)
+[![Facebook](https://img.shields.io/badge/Facebook-Salman_Rahman-1877f2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Hafez.Md.Salman.Rahman)
+[![Instagram](https://img.shields.io/badge/Instagram-%40hafez.md.salman.rahman-e4405f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hafez.md.salman.rahman)
+[![Threads](https://img.shields.io/badge/Threads-%40hafez.md.salman.rahman-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@hafez.md.salman.rahman)
+[![TikTok](https://img.shields.io/badge/TikTok-%40salmanrahmanksa-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@salmanrahmanksa)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Salman_Rahman-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salmanrahman360)
+[![Medium](https://img.shields.io/badge/Medium-%40SalmanRahman360-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@SalmanRahman360)
+[![Pinterest](https://img.shields.io/badge/Pinterest-%40salmanrahman360-bd081c?style=for-the-badge&logo=pinterest&logoColor=white)](https://www.pinterest.com/salmanrahman360)
+[![Reddit](https://img.shields.io/badge/Reddit-u%2FSalmanRahman360-ff4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/SalmanRahman360)
+[![Telegram](https://img.shields.io/badge/Telegram-%40salmanrahmandigital-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/salmanrahmandigital)
 
 Thanks for visiting my profile. Feel free to explore my repositories below.
